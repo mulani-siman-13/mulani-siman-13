@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Siman! 👋
 
-<!--
-**mulani-siman-13/mulani-siman-13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Third-Year Computer Engineering Student  
+💻 Aspiring Software Developer | AI & Data Science Enthusiast
 
-Here are some ideas to get you started:
+I'm a computer engineering student passionate about building technology-driven solutions to real-world problems. I enjoy learning new technologies, developing projects, and exploring the possibilities of Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🔭 Currently working on software development projects.
+- 🌱 Learning Python, Data Structures & Algorithms, SQL and AI.
+- 🤖 Interested in Artificial Intelligence and Data Science.
+- 💡 Love participating in hackathons and solving real-world problems.
+- 🎯 Working towards becoming a Data Scientist.
+
+### 🛠️ Tech Stack
+
+**Languages:**  
+Python | Java | JavaScript | SQL
+
+**Web Development:**  
+HTML | CSS | Node.js | Express.js
+
+**Database:**  
+PostgreSQL | MySQL
+
+**Tools:**  
+Git | GitHub | VS Code
+
+### 🌟 Featured Project
+
+**MealBridge – AI-Powered Food Rescue Platform**
+
+A food rescue platform designed to connect food donors with NGOs, helping reduce food waste and support communities.
+
+- Developed frontend and backend components.
+- Worked on PostgreSQL database integration.
+- Collaborated on API development and AI integration.
+
+### 📫 Connect With Me
+
+- GitHub: [@mulani-siman-13](https://github.com/mulani-siman-13)
+- LinkedIn: [Add your LinkedIn URL here](#)
+
+---
+
+⭐ *Always learning, building and growing.*
